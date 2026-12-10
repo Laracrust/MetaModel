@@ -7,7 +7,7 @@ license = "MIT"
 description = "Let developers customize the migrations of your Laravel Rust package."
 repository = "https://github.com/Laracrust/MetaModel"
 keywords = ["laravel", "migrations", "package"]
-include = ["src/**", "resources/**", "build.rs", "Cargo.toml", "README.md", "LICENSE"]
+include = ["src/**", "resources/**", "Cargo.toml", "README.md", "LICENSE"]
 
 [features]
 # The framework refuses `database` without a driver, so the package forwards the app's choice.
