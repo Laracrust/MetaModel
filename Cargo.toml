@@ -1,0 +1,20 @@
+[package]
+name = "laracrust-meta-model"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "MIT"
+description = "Let developers customize the migrations of your Laravel Rust package."
+repository = "https://github.com/Laracrust/MetaModel"
+keywords = ["laravel", "migrations", "package"]
+include = ["src/**", "resources/**", "build.rs", "Cargo.toml", "README.md", "LICENSE"]
+
+[features]
+# The framework refuses `database` without a driver, so the package forwards the app's choice.
+default = ["sqlite"]
+sqlite = ["laravel-rust/database-sqlite"]
+postgres = ["laravel-rust/database-postgres"]
+mysql = ["laravel-rust/database-mysql"]
+
+[dependencies]
+laravel-rust = { version = "0.3", default-features = false }
